@@ -1,0 +1,5 @@
+# Arquivos binários do Power BI e Excel — não tentar fazer diff/merge de texto
+*.pbix  binary
+*.pbip  binary
+*.xlsx  binary
+*.png   binary

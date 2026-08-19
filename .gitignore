@@ -1,0 +1,15 @@
+# Arquivos temporários do Power BI / Office
+~$*
+*.tmp
+*.pbix.lock
+.pbi/localSettings.json
+.pbi/cache.abf
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credenciais e dados sensíveis
+*.env
+credentials.json
